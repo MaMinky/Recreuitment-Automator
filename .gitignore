@@ -1,0 +1,23 @@
+# Môi trường ảo
+venv/
+.venv/
+env/
+
+# Dữ liệu nhạy cảm (KHÔNG ĐƯỢC ĐẨY LÊN)
+data/
+config/.env
+*.sqlite
+
+# File rác Python
+__pycache__/
+*.py[cod]
+
+# Thư mục đóng gói EXE
+dist/
+build/
+output/
+*.spec
+
+# File hệ thống
+.DS_Store
+Thumbs.db
